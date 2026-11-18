@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hyonnnnnn.github.io/sitemap.xml
+Sitemap: https://hyonnnnnn.github.io/no-cap/sitemap.xml
